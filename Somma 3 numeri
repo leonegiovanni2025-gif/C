@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+int main(void){
+
+float x,y,z,somma;
+    
+    scanf("%f",&x);
+  
+    scanf("%f",&y);
+  
+    scanf("%f",&z);
+    
+    somma =x+y+z;
+
+    printf("la somma tra %f,%f;%f è %f ",x,y,z, somma);
+    printf("%f",somma);
+}
+
+
