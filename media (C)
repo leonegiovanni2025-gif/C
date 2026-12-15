@@ -3,13 +3,15 @@
 int main(void){
 
 float x,y,z,media ;
-    scanf("%f",&x);    
+    
+    scanf("%f",&x);
+  
     scanf("%f",&y);
+  
     scanf("%f",&z);
     
     media=(x+y+z)/3;
 
+    printf("la media tra %f,%f;%f è %f ",x,y,z, media);
     printf("%f",media);
 }
-
-
